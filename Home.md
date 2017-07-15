@@ -1,5 +1,4 @@
-Flappy Bird (tạm dịch là "chú chim vỗ cánh") là một trò chơi điện tử trên điện thoại do Nguyễn Hà Đông,một developer ở Hà Nội, Việt Nam phát triển,và do dotGEARS, một studio phát triển game quy mô nhỏ, hoạt động độc lập có trụ sở tại Việt Nam phát hành vào năm 2013.
-<img src="https://cdn.tgdd.vn/Files/2015/07/20/671068/untitled-1.png">
-Trò chơi được trình bày theo phong cách side-scroller (phong cách game với các đối tượng được nhìn thấy ở mặt bên (side-view) và di chuyển từ cạnh trái sang cạnh phải của màn hình), trong đó người chơi điều khiển một chú chim, cố gắng vượt qua các hàng ống màu xanh lá cây mà không chạm vào chúng. Nguyễn Hà Đông tạo ra Flappy Bird trong vòng một vài ngày, sử dụng một nhân vật chú chim mà anh đã thiết kế cho một dự án trò chơi bị hủy bỏ vào năm 2012.
-Dựa trên nền tảng ý tưởng game team chúng tôi thự hiện xây dựng lại game bằng ngôn ngữ java một cách đơn giản, dễ hiểu cho người lập trình .Với mục đích tham gia vào cộng đồng mã nguồn mở ,để có thể khắc phục lỗi chưa làm được và phát triển hơn nữa trong thời gian tới.
+Phần mềm quản lý cửa hàng máy tính được viết bằng ngôn ngữ C# dưới dạng windows form ,đơn giản dễ hiểu cho người dùng.
+<img src="https://plus.google.com/u/0/photos/photo/114858733705361200823/6443055479510033586?icm=false">
+
 > **_Chào mừng bạn đến với kênh chuyền thông của chúng tôi"https://www.facebook.com/groups/1905886119628333/?source=create_flow"_**
